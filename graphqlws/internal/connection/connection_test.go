@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ddollar/graphql-transport-ws/graphqlws/internal/connection"
+	"go.ddollar.dev/graphql-transport-ws/graphqlws/internal/connection"
 )
 
 type messageIntention int

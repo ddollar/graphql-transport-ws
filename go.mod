@@ -1,4 +1,4 @@
-module github.com/ddollar/graphql-transport-ws
+module go.ddollar.dev/graphql-transport-ws
 
 go 1.15
 
